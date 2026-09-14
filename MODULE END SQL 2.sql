@@ -5767,9 +5767,8 @@ SET PreferredPaymentMode = CASE
 			   END;  
 select *from customer_churn;
 
-ALTER TABLE customer_churn  
-CHANGE COLUMN PreferedOrderCat PreferredOrderCat VARCHAR(20),
-CHANGE COLUMN HourSpendOnApp HoursSpentOnApp INT;
+ALTER TABLE customer_churn  RENAME COLUMN PreferedOrderCat  TO PreferredOrderCat VARCHAR;
+ALTER TABLE customer_churn  RENAME  COLUMN HourSpendOnApp TO HoursSpentOnApp;
 select*from customers_churn;
 
 ALTER TABLE customer_churn
